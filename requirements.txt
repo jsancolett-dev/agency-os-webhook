@@ -1,0 +1,4 @@
+Flask[async]
+gunicorn
+psycopg2-binary
+SQLAlchemy
